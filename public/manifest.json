@@ -1,0 +1,10 @@
+{
+  "name": "LifeQR - Emergency Medical ID",
+  "short_name": "LifeQR",
+  "description": "Your medical information when every second counts",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#DC2626",
+  "icons": []
+}
