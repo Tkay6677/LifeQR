@@ -17,7 +17,7 @@ export default async function EmergencyCardPage({ params }: { params: Promise<{ 
     return (
       <EmergencyCardClient
         name="Sarah Anderson"
-        preferredName="Ada"
+        preferredName="Sarah"
         dob={new Date('1992-06-14')}
         blood="O+"
         photo={null}
@@ -51,8 +51,8 @@ export default async function EmergencyCardPage({ params }: { params: Promise<{ 
           { _id: '2', name: 'Levetiracetam', dosage: '500mg', frequency: 'Twice daily', instructions: 'Anti-seizure medication — do not skip' },
         ]}
         contacts={[
-          { _id: '1', name: 'Ngozi Okonkwo', relationship: 'Mother', phone: '+234 801 234 5678', priority: 1, whatsapp: '+2348012345678' },
-          { _id: '2', name: 'Dr. Emeka Bello', relationship: 'Neurologist', phone: '+234 1 460 3200', priority: 2 },
+          { _id: '1', name: 'Daisy Anderson', relationship: 'Mother', phone: '+234 801 234 5678', priority: 1, whatsapp: '+2348012345678' },
+          { _id: '2', name: 'John Anderson', relationship: 'Neurologist', phone: '+234 1 460 3200', priority: 2 },
         ]}
       />
     )
